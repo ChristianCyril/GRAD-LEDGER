@@ -5,7 +5,7 @@ import Header from '../../../components/Header';
 import OrgSuperAdminSidebar from '../../../components/OrgSuperAdminSidebar';
 import './ChangePassword.css';
 import useApiPrivate from '../../../hooks/useApiPrivate';
-import OrgAdminSidebar from '../../../components/OrgAdminSideBar';
+import OrgAdminSidebar from '../../../components/OrgAdminSidebar';
 
 
 

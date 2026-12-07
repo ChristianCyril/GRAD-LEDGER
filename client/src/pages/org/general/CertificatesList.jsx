@@ -4,7 +4,7 @@ import { useAuth } from '../../../hooks/useAuth';
 import Header from '../../../components/Header';
 import OrgSuperAdminSidebar from '../../../components/OrgSuperAdminSidebar';
 import './CertificatesList.css';
-import OrgAdminSidebar from '../../../components/OrgAdminSideBar';
+import OrgAdminSidebar from '../../../components/OrgAdminSidebar';
 
 /* ─── Constants ──────────────────────────────────────── */
 

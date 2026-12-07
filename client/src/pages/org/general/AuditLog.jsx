@@ -3,7 +3,7 @@ import useApiPrivate from '../../../hooks/useApiPrivate';
 import { useAuth } from '../../../hooks/useAuth';
 import Header from '../../../components/Header';
 import OrgSuperAdminSidebar from '../../../components/OrgSuperAdminSidebar';
-import OrgAdminSidebar from '../../../components/OrgAdminSideBar';
+import OrgAdminSidebar from '../../../components/OrgAdminSidebar';
 import './AuditLog.css';
 
 /* ─── Constants ──────────────────────────────────────── */

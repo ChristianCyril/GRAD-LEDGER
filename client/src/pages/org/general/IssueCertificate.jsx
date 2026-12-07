@@ -4,7 +4,7 @@ import './IssueCertificate.css';
 import Header from '../../../components/Header';
 import OrgSuperAdminSidebar from '../../../components/OrgSuperAdminSidebar';
 import { useAuth } from '../../../hooks/useAuth';
-import OrgAdminSidebar from '../../../components/OrgAdminSideBar';
+import OrgAdminSidebar from '../../../components/OrgAdminSidebar';
 
 /* ─── Constants ─────────────────────────────────────── */
 
