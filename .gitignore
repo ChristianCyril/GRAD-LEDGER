@@ -5,4 +5,5 @@ backend/.env
 client/.env
 backend/.env.test
 frontend-design-strategy.md
+backend/.env.production
 _report_extract.txt
